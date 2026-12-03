@@ -1,14 +1,14 @@
 {
-  "version": 16,
-  "message": "Launcher 9: recognizes the re-packed 18.0 game file; no longer stops when the pack was re-extracted.",
+  "version": 17,
+  "message": "Launcher 10: no more handle.exe (it could freeze the game on some PCs, e.g. with anti-cheat software).",
   "official_hash": "6D0A3E26D0972C219E3FCC18776B0AE67719BFA218BA4D1477388207E7DC8A52",
-  "pak_url": "https://github.com/HerasX/Allods-English/releases/download/v16/Texts_x64_source.pak",
+  "pak_url": "https://github.com/HerasX/Allods-English/releases/download/v17/Texts_x64_source.pak",
   "pak_sha256": "F44D8B0CAA2F62D06950CA0F0990AB84FA542892C70874F0A1E56AD461B53E55",
-  "script_version": 9,
-  "script_url": "https://github.com/HerasX/Allods-English/releases/download/v16/launch_translated.ps1",
-  "script_sha256": "0672D2EF8E395A6146DF220A9BCA950543086A8646CFA8962FE4CF6EB48C3AF5",
-  "merge_url": "https://github.com/HerasX/Allods-English/releases/download/v16/LocMerge.cs",
-  "merge_sha256": "2F444E1B43F1D025C0E5771A012F38FD84DB03A1306F831F6FCB9933420AAECE",
+  "script_version": 10,
+  "script_url": "https://github.com/HerasX/Allods-English/releases/download/v17/launch_translated.ps1",
+  "script_sha256": "BBE114870564E4600922F1BC0F3BED16920230D99675A5CB49D5009E2172A48F",
+  "merge_url": "https://github.com/HerasX/Allods-English/releases/download/v17/LocMerge.cs",
+  "merge_sha256": "D28838D159A5F36DDF20E2BC5BEC3D45951A11AE390368B07BF0DE59FB892F06",
   "addons": [
     {
       "name": "RuSearch",
