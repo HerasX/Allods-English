@@ -1,13 +1,13 @@
 {
-  "version": 14,
-  "message": "Game 18.0: the whole 18.0 update is now translated (about 4,700 new texts: Izune, Goblingrad, Isa...). Launcher 8 applies the texts itself (swap_engine.exe is no longer used). Friends: re-download the full pack once.",
+  "version": 15,
+  "message": "Class talent tooltips: official game terms checked (Tenacity, Etudes).",
   "official_hash": "E4A09DF4F3243BEA3A35E0705DD22DE27EDCCF78978B7D094020B52AEE7FEE77",
-  "pak_url": "https://github.com/HerasX/Allods-English/releases/download/v14/Texts_x64_source.pak",
-  "pak_sha256": "A35C633F006A120BFBBF70877C90DB4836E6EDFAF0DD4230E8A09AE43121A451",
+  "pak_url": "https://github.com/HerasX/Allods-English/releases/download/v15/Texts_x64_source.pak",
+  "pak_sha256": "F44D8B0CAA2F62D06950CA0F0990AB84FA542892C70874F0A1E56AD461B53E55",
   "script_version": 8,
-  "script_url": "https://github.com/HerasX/Allods-English/releases/download/v14/launch_translated.ps1",
+  "script_url": "https://github.com/HerasX/Allods-English/releases/download/v15/launch_translated.ps1",
   "script_sha256": "311FB0890C8D0D68E73DAE3DF2949EA9B11901FF3DCA611362A4D2F860BD4C06",
-  "merge_url": "https://github.com/HerasX/Allods-English/releases/download/v14/LocMerge.cs",
+  "merge_url": "https://github.com/HerasX/Allods-English/releases/download/v15/LocMerge.cs",
   "merge_sha256": "2F444E1B43F1D025C0E5771A012F38FD84DB03A1306F831F6FCB9933420AAECE",
   "addons": [
     {
