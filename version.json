@@ -1,20 +1,17 @@
 {
-  "version": 15,
-  "message": "Class talent tooltips: official game terms checked (Tenacity, Etudes).",
-  "official_hash": "E4A09DF4F3243BEA3A35E0705DD22DE27EDCCF78978B7D094020B52AEE7FEE77",
-  "pak_url": "https://github.com/HerasX/Allods-English/releases/download/v15/Texts_x64_source.pak",
+  "version": 16,
+  "message": "Launcher 9: recognizes the re-packed 18.0 game file; no longer stops when the pack was re-extracted.",
+  "official_hash": "6D0A3E26D0972C219E3FCC18776B0AE67719BFA218BA4D1477388207E7DC8A52",
+  "pak_url": "https://github.com/HerasX/Allods-English/releases/download/v16/Texts_x64_source.pak",
   "pak_sha256": "F44D8B0CAA2F62D06950CA0F0990AB84FA542892C70874F0A1E56AD461B53E55",
-  "script_version": 8,
-  "script_url": "https://github.com/HerasX/Allods-English/releases/download/v15/launch_translated.ps1",
-  "script_sha256": "311FB0890C8D0D68E73DAE3DF2949EA9B11901FF3DCA611362A4D2F860BD4C06",
-  "merge_url": "https://github.com/HerasX/Allods-English/releases/download/v15/LocMerge.cs",
+  "script_version": 9,
+  "script_url": "https://github.com/HerasX/Allods-English/releases/download/v16/launch_translated.ps1",
+  "script_sha256": "0672D2EF8E395A6146DF220A9BCA950543086A8646CFA8962FE4CF6EB48C3AF5",
+  "merge_url": "https://github.com/HerasX/Allods-English/releases/download/v16/LocMerge.cs",
   "merge_sha256": "2F444E1B43F1D025C0E5771A012F38FD84DB03A1306F831F6FCB9933420AAECE",
   "addons": [
     {
       "name": "RuSearch",
       "version": "3.5.2",
       "url": "https://github.com/HerasX/Allods-English/releases/download/v8/RuSearch.zip",
-      "sha256": "869CE9E4920D13469CB47EC7D2780241C21CEF3B19203A2F1129525364C1D710"
-    }
-  ]
-}
+      "sha256": "869CE9E4920D13469CB47EC7D2780241C21CEF3B19203A2
