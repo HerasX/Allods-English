@@ -1,20 +1,20 @@
 {
-  "version": 19,
-  "message": "Launcher 13: fixes the error 'Could not write to output file ... Temp' on PCs whose Windows user name has accents.",
+  "version": 20,
+  "message": "RuSearch 3.6.0: the item dictionary now loads in the background after login, fixing the game freezing at 82% on some PCs.",
   "official_hash": "AC26879B6E4A513F1B40E576BD9AA5CEBC9F3A43067583BF3F2CA2AD973B02F4",
-  "pak_url": "https://github.com/HerasX/Allods-English/releases/download/v19/Texts_x64_source.pak",
-  "pak_sha256": "AC3372B1DDBD753FB24C71DB7935399427AF2E7F3427A4E5A80C6048535F0AEF",
+  "pak_url": "https://github.com/HerasX/Allods-English/releases/download/v20/Texts_x64_source.pak",
+  "pak_sha256": "87C9B5127DCABC43A6E2810616F256743ECFA2085BA523DFAE38D172C1B1C239",
   "script_version": 13,
-  "script_url": "https://github.com/HerasX/Allods-English/releases/download/v19/launch_translated.ps1",
+  "script_url": "https://github.com/HerasX/Allods-English/releases/download/v20/launch_translated.ps1",
   "script_sha256": "721575595C0AA6D0567850E57BD9269C7FA2294E82C28B3612E2943AC9CF38A6",
-  "merge_url": "https://github.com/HerasX/Allods-English/releases/download/v19/LocMerge.cs",
+  "merge_url": "https://github.com/HerasX/Allods-English/releases/download/v20/LocMerge.cs",
   "merge_sha256": "E7F01642B2EE27D793E4B78D96A23E71ABF03BDBCB76A61181D6E059C542B40E",
   "addons": [
     {
       "name": "RuSearch",
-      "version": "3.5.2",
-      "url": "https://github.com/HerasX/Allods-English/releases/download/v8/RuSearch.zip",
-      "sha256": "869CE9E4920D13469CB47EC7D2780241C21CEF3B19203A2F1129525364C1D710"
+      "version": "3.6.0",
+      "url": "https://github.com/HerasX/Allods-English/releases/download/v20/RuSearch.zip",
+      "sha256": "77D4A08B8D014D919268688BA828762D02EEF9C1855AB2D7AEA69F7BD9F36D87"
     }
   ]
 }
