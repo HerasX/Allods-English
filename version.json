@@ -1,13 +1,13 @@
 {
-  "version": 18,
-  "message": "156 lines whose official English was out of date (class rubies and skills, rewards, items) are retranslated from the current Russian. Launcher 12: no more freeze at 82%, detects a second Allods install.",
+  "version": 19,
+  "message": "Launcher 13: fixes the error 'Could not write to output file ... Temp' on PCs whose Windows user name has accents.",
   "official_hash": "AC26879B6E4A513F1B40E576BD9AA5CEBC9F3A43067583BF3F2CA2AD973B02F4",
-  "pak_url": "https://github.com/HerasX/Allods-English/releases/download/v18/Texts_x64_source.pak",
+  "pak_url": "https://github.com/HerasX/Allods-English/releases/download/v19/Texts_x64_source.pak",
   "pak_sha256": "AC3372B1DDBD753FB24C71DB7935399427AF2E7F3427A4E5A80C6048535F0AEF",
-  "script_version": 12,
-  "script_url": "https://github.com/HerasX/Allods-English/releases/download/v18/launch_translated.ps1",
-  "script_sha256": "D5A5A0BB8ACB88AEDBDD09A64113EAC87B26259756AACE561191481D4926121A",
-  "merge_url": "https://github.com/HerasX/Allods-English/releases/download/v18/LocMerge.cs",
+  "script_version": 13,
+  "script_url": "https://github.com/HerasX/Allods-English/releases/download/v19/launch_translated.ps1",
+  "script_sha256": "721575595C0AA6D0567850E57BD9269C7FA2294E82C28B3612E2943AC9CF38A6",
+  "merge_url": "https://github.com/HerasX/Allods-English/releases/download/v19/LocMerge.cs",
   "merge_sha256": "E7F01642B2EE27D793E4B78D96A23E71ABF03BDBCB76A61181D6E059C542B40E",
   "addons": [
     {
