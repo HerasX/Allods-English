@@ -1,6 +1,6 @@
 {
-  "version": 20,
-  "message": "RuSearch 3.6.0: the item dictionary now loads in the background after login, fixing the game freezing at 82% on some PCs.",
+  "version": 21,
+  "message": "RuSearch 3.7.0: 2,275 new item names added to the auction house dictionary.",
   "official_hash": "AC26879B6E4A513F1B40E576BD9AA5CEBC9F3A43067583BF3F2CA2AD973B02F4",
   "pak_url": "https://github.com/HerasX/Allods-English/releases/download/v20/Texts_x64_source.pak",
   "pak_sha256": "87C9B5127DCABC43A6E2810616F256743ECFA2085BA523DFAE38D172C1B1C239",
@@ -12,9 +12,9 @@
   "addons": [
     {
       "name": "RuSearch",
-      "version": "3.6.0",
-      "url": "https://github.com/HerasX/Allods-English/releases/download/v20/RuSearch.zip",
-      "sha256": "77D4A08B8D014D919268688BA828762D02EEF9C1855AB2D7AEA69F7BD9F36D87"
+      "version": "3.7.0",
+      "url": "https://github.com/HerasX/Allods-English/releases/download/v21/RuSearch.zip",
+      "sha256": "06C6331131424E331E88D32EE43004BE91C38BB9B4D74C6429BF4129A68F6A9E"
     }
   ]
 }
