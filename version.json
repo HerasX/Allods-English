@@ -1,9 +1,9 @@
 {
-  "version": 26,
-  "message": "Fix: game stuck at 82% on some PCs. The chat word filter uses the official Russian lists again.",
+  "version": 27,
+  "message": "Class rubies and abilities: about 250 outdated official English descriptions retranslated from the current Russian.",
   "official_hash": "5C8AB3017E439FFA5F6079F5CBBE7862C8FAD9A0E60CBA0AAF1A70AFBB3EF728",
-  "pak_url": "https://github.com/HerasX/Allods-English/releases/download/v26/Texts_x64_source.pak",
-  "pak_sha256": "2087D5C07B315D86B472FA8C54DBF0D719FFCBD80B3D4546A61C7EBE19B60BE8",
+  "pak_url": "https://github.com/HerasX/Allods-English/releases/download/v27/Texts_x64_source.pak",
+  "pak_sha256": "6B8043F069EB02BCA117C5E171459BDAF6B528456520D871C92D479E798EF728",
   "script_version": 13,
   "script_url": "https://github.com/HerasX/Allods-English/releases/download/v20/launch_translated.ps1",
   "script_sha256": "721575595C0AA6D0567850E57BD9269C7FA2294E82C28B3612E2943AC9CF38A6",
